@@ -1,0 +1,83 @@
+:root{
+  --bg: #f3e9ff;
+  --card-bg: #1f1b2e;
+  --accent: #8b5cf6; /* purple */
+  --accent-2: #b98cff;
+  --muted: #c8bfe1;
+  --white: #ffffff;
+}
+
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif}
+html,body,#root{height:100%;margin:0;background:linear-gradient(180deg,#efe6ff,#f7f2ff);display:flex;align-items:center;justify-content:center;padding:30px}
+
+.todo-app-root{width:520px;max-width:96%}
+.todo-card{
+  background: linear-gradient(180deg,#171428,#221a33);
+  border-radius:10px;
+  padding:28px;
+  box-shadow: 0 12px 30px rgba(16,11,34,0.5);
+  color:var(--white);
+  position:relative;
+  border:6px solid rgba(139,92,246,0.12);
+}
+
+.title{
+  text-align:center;
+  margin:0 0 18px 0;
+  font-size:28px;
+  letter-spacing:0.6px;
+  font-weight:700;
+}
+
+.input-row{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-bottom:18px;
+}
+
+.input-row input{
+  flex:1;
+  padding:12px 14px;
+  border-radius:6px;
+  border:1px solid rgba(255,255,255,0.06);
+  background: rgba(255,255,255,0.03);
+  color:var(--white);
+  outline:none;
+  transition:box-shadow .15s;
+}
+.input-row input::placeholder{ color:rgba(255,255,255,0.35) }
+.input-row input:focus{ box-shadow:0 4px 18px rgba(139,92,246,0.12) }
+
+.btn{
+  background:var(--accent);
+  color:var(--white);
+  border:none;
+  padding:10px 14px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn.add{ background:var(--accent-2) }
+.btn.small{ padding:6px 10px; font-size:14px; margin-left:6px }
+.btn.danger{ background:#ff6b6b }
+
+.tasks-list{ display:flex; flex-direction:column; gap:12px; margin-bottom:16px }
+
+.todo-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:14px 16px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border-radius:8px;
+  border-left:6px solid rgba(255,255,255,0.02);
+}
+.todo-item.done{ opacity:0.6; text-decoration:line-through }
+
+.todo-text{ flex:1; cursor:pointer; padding-right:12px; color:var(--white); font-weight:600 }
+.todo-actions{ display:flex; gap:8px; align-items:center }
+
+.empty{ text-align:center; color:var(--muted); padding:18px 0 }
+
+.card-footer{ display:flex; justify-content:space-between; color:var(--muted); font-size:14px; align-items:center }
